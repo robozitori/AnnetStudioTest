@@ -14,7 +14,7 @@ export default defineConfig({
       },
       server: { entry: "server" },
     }),
-    nitro({ preset: "cloudflare-module" }),
+    nitro(),
     react(),
   ],
   resolve: {
